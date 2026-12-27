@@ -1,0 +1,8 @@
+{
+  "_comment": "Reference values for Cline, Roo Code and Kilo Code. Open the extension settings, choose the OpenAI Compatible provider, and enter these values. Replace the placeholder key with your own prepaid key.",
+  "apiProvider": "openai",
+  "openAiBaseUrl": "https://api.aitokendepot.com/v1",
+  "openAiApiKey": "sk-your-prepaid-key",
+  "openAiModelId": "anthropic/claude-sonnet-4.5",
+  "openAiStreamingEnabled": true
+}
