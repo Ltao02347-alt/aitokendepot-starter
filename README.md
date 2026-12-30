@@ -17,7 +17,7 @@ A few situations where a hard cap is easier to live with than open billing:
 - **Contractors and short projects.** Give a contractor a key with a set amount instead of adding them to your provider account. When the project ends, the key is done.
 - **No USD card.** Keys are priced in USD and paid with USDT (TRC20). The key is delivered automatically after the payment confirms on-chain.
 
-Pricing is the upstream OpenRouter price times 1.25. The markup is stated on the site.
+Pricing is the upstream OpenRouter price times 1.15. The markup is stated on the site.
 
 If you just want to see whether it works, there is a [free trial key](https://aitokendepot.com/en/trial). It needs an email, no card. One claim per email, account and network, and daily issuance is capped.
 
